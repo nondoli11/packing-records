@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 959" width="920" height="959">
+  <rect width="920" height="959" fill="#0f172a"/>
+  <polygon points="866.00,917.00 54.00,105.00 54.00,917.00" fill="#1e293b" stroke="#f8fafc" stroke-width="3.2" stroke-linejoin="round"/>
+  <polygon points="289.78,712.74 266.16,671.93 219.00,671.98 195.47,712.84 219.09,753.66 266.24,753.61" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="242.62" y="711.10" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">1</text>
+  <text x="242.62" y="721.71" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.1°</text>
+  <polygon points="289.78,631.07 266.16,590.25 219.00,590.30 195.47,631.17 219.09,671.98 266.24,671.93" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="242.62" y="629.42" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">2</text>
+  <text x="242.62" y="640.03" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.1°</text>
+  <polygon points="363.02,676.23 339.39,635.42 292.24,635.47 268.70,676.33 292.33,717.15 339.48,717.10" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="315.86" y="674.59" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">3</text>
+  <text x="315.86" y="685.20" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.1°</text>
+  <polygon points="370.06,757.98 346.48,717.14 299.33,717.14 275.75,757.98 299.33,798.82 346.48,798.82" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="322.91" y="756.28" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">4</text>
+  <text x="322.91" y="766.89" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.0°</text>
+  <polygon points="438.21,709.33 414.59,668.52 367.43,668.57 343.90,709.43 367.52,750.24 414.67,750.19" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="391.05" y="707.68" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">5</text>
+  <text x="391.05" y="718.29" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.1°</text>
+  <polygon points="289.78,549.39 266.16,508.58 219.00,508.63 195.47,549.49 219.09,590.30 266.24,590.25" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="242.62" y="547.74" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">6</text>
+  <text x="242.62" y="558.35" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.1°</text>
+  <polygon points="512.47,744.04 488.85,703.23 441.69,703.28 418.16,744.14 441.78,784.95 488.94,784.90" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="465.31" y="742.39" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">7</text>
+  <text x="465.31" y="753.00" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.1°</text>
+  <polygon points="296.83,794.49 273.25,753.65 226.10,753.65 202.52,794.49 226.10,835.32 273.25,835.32" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="249.67" y="792.79" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">8</text>
+  <text x="249.67" y="803.40" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.0°</text>
+  <polygon points="363.02,594.56 339.39,553.75 292.24,553.80 268.70,594.66 292.33,635.47 339.48,635.42" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="315.86" y="592.91" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">9</text>
+  <text x="315.86" y="603.52" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.1°</text>
+  <polygon points="445.26,791.07 421.69,750.24 374.53,750.24 350.95,791.07 374.53,831.91 421.69,831.91" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="398.11" y="789.38" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">10</text>
+  <text x="398.11" y="799.99" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.0°</text>
+  <polygon points="222.57,759.67 198.95,718.86 151.79,718.91 128.26,759.77 151.88,800.59 199.04,800.54" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="175.41" y="758.02" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">11</text>
+  <text x="175.41" y="768.63" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.1°</text>
+  <polygon points="219.04,590.23 195.42,549.42 148.27,549.47 124.73,590.33 148.35,631.14 195.51,631.09" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="171.89" y="588.58" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">12</text>
+  <text x="171.89" y="599.19" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.1°</text>
+  <polygon points="219.04,671.91 195.42,631.09 148.27,631.14 124.73,672.01 148.35,712.82 195.51,712.77" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="171.89" y="670.26" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">13</text>
+  <text x="171.89" y="680.87" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.1°</text>
+  <polygon points="219.04,508.55 195.42,467.74 148.27,467.79 124.73,508.65 148.35,549.47 195.51,549.42" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="171.89" y="506.91" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">14</text>
+  <text x="171.89" y="517.52" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.1°</text>
+  <polygon points="198.13,384.12 151.04,381.64 125.35,421.18 146.75,463.20 193.84,465.68 219.53,426.14" fill="#35a1a1" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="172.44" y="421.96" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">15</text>
+  <text x="172.44" y="432.57" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">57.0°</text>
+  <polygon points="592.17,769.41 568.59,728.57 521.44,728.57 497.86,769.41 521.44,810.25 568.59,810.25" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="545.01" y="767.71" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">16</text>
+  <text x="545.01" y="778.32" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.0°</text>
+  <polygon points="417.53,586.90 370.41,585.21 345.38,625.17 367.48,666.83 414.61,668.52 439.63,628.55" fill="#31a09b" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="392.51" y="625.17" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">17</text>
+  <text x="392.51" y="635.78" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">57.9°</text>
+  <polygon points="289.78,467.72 266.16,426.90 219.00,426.95 195.47,467.82 219.09,508.63 266.24,508.58" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="242.62" y="466.07" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">18</text>
+  <text x="242.62" y="476.68" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.1°</text>
+  <polygon points="519.52,825.81 495.94,784.98 448.79,784.98 425.21,825.81 448.79,866.65 495.94,866.65" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="472.36" y="824.12" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">19</text>
+  <text x="472.36" y="834.73" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.0°</text>
+  <polygon points="651.96,829.20 628.38,788.36 581.23,788.36 557.65,829.20 581.23,870.04 628.38,870.04" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="604.80" y="827.50" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">20</text>
+  <text x="604.80" y="838.11" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.0°</text>
+  <polygon points="356.35,800.42 309.20,800.40 285.60,841.23 309.16,882.08 356.31,882.10 379.91,841.27" fill="#2a9d8f" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="332.75" y="839.55" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">21</text>
+  <text x="332.75" y="850.16" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">60.0°</text>
+  <polygon points="514.41,662.37 490.81,621.55 443.65,621.58 420.10,662.44 443.71,703.26 490.86,703.23" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="467.26" y="660.71" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">22</text>
+  <text x="467.26" y="671.32" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.0°</text>
+  <polygon points="230.55,843.05 206.98,802.21 159.82,802.21 136.24,843.05 159.82,883.88 206.98,883.88" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="183.40" y="841.35" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">23</text>
+  <text x="183.40" y="851.96" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.0°</text>
+  <polygon points="363.02,512.88 339.39,472.07 292.24,472.12 268.70,512.98 292.33,553.80 339.48,553.75" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="315.86" y="511.24" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">24</text>
+  <text x="315.86" y="521.85" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.1°</text>
+  <polygon points="203.69,301.03 157.08,293.88 127.58,330.67 144.69,374.61 191.30,381.76 220.80,344.97" fill="#4ba9c5" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="174.19" y="336.12" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">25</text>
+  <text x="174.19" y="346.73" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">51.3°</text>
+  <polygon points="581.17,645.42 534.38,639.55 505.90,677.13 524.21,720.59 571.00,726.46 599.48,688.87" fill="#45a7bb" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="552.69" y="681.31" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">26</text>
+  <text x="552.69" y="691.92" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">52.9°</text>
+  <polygon points="148.31,794.42 124.69,753.61 77.53,753.66 54.00,794.52 77.62,835.33 124.78,835.28" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="101.16" y="792.77" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">27</text>
+  <text x="101.16" y="803.38" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.1°</text>
+  <polygon points="719.16,876.16 695.58,835.32 648.42,835.32 624.85,876.16 648.42,917.00 695.58,917.00" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="672.00" y="874.46" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">28</text>
+  <text x="672.00" y="885.07" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.0°</text>
+  <polygon points="148.31,712.74 124.69,671.93 77.53,671.98 54.00,712.84 77.62,753.66 124.78,753.61" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="101.16" y="711.10" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">29</text>
+  <text x="101.16" y="721.71" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.1°</text>
+  <polygon points="148.31,631.07 124.69,590.25 77.53,590.31 54.00,631.17 77.62,671.98 124.78,671.93" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="101.16" y="629.42" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">30</text>
+  <text x="101.16" y="640.03" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.1°</text>
+  <polygon points="584.76,876.16 561.18,835.32 514.03,835.32 490.45,876.16 514.03,917.00 561.18,917.00" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="537.60" y="874.46" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">31</text>
+  <text x="537.60" y="885.07" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.0°</text>
+  <polygon points="148.31,549.39 124.69,508.58 77.53,508.63 54.00,549.49 77.62,590.31 124.78,590.25" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="101.16" y="547.74" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">32</text>
+  <text x="101.16" y="558.35" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.1°</text>
+  <polygon points="127.64,425.68 80.62,422.08 54.00,461.01 74.40,503.52 121.42,507.11 148.04,468.19" fill="#3aa3aa" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="101.02" y="462.90" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">33</text>
+  <text x="101.02" y="473.51" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">55.6°</text>
+  <polygon points="444.37,535.31 420.76,494.49 373.61,494.52 350.06,535.38 373.67,576.20 420.82,576.17" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="397.21" y="533.65" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">34</text>
+  <text x="397.21" y="544.26" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.0°</text>
+  <polygon points="148.31,380.79 124.46,340.11 77.30,340.43 54.00,381.42 77.85,422.10 125.01,421.79" fill="#2e9e8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="101.15" y="379.41" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">35</text>
+  <text x="101.15" y="390.02" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.4°</text>
+  <polygon points="430.70,835.32 383.54,835.20 359.86,875.97 383.32,916.87 430.48,917.00 454.17,876.23" fill="#2a9d8f" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="407.01" y="874.40" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">36</text>
+  <text x="407.01" y="885.01" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">59.8°</text>
+  <polygon points="127.85,258.56 80.85,254.69 54.00,293.45 74.14,336.09 121.14,339.96 147.99,301.20" fill="#3ba3ac" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="101.00" y="295.63" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">37</text>
+  <text x="101.00" y="306.24" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">55.3°</text>
+  <polygon points="282.17,835.32 235.01,835.32 211.44,876.16 235.01,917.00 282.17,917.00 305.75,876.16" fill="#2a9d8f" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="258.59" y="874.46" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">38</text>
+  <text x="258.59" y="885.07" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">60.0°</text>
+  <polygon points="131.79,835.32 84.63,835.32 61.05,876.16 84.63,917.00 131.79,917.00 155.36,876.16" fill="#2a9d8f" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="108.21" y="874.46" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">39</text>
+  <text x="108.21" y="885.07" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">60.0°</text>
+  <polygon points="281.62,336.76 235.17,328.63 204.90,364.79 221.08,409.08 267.53,417.22 297.80,381.06" fill="#4fabcd" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="251.35" y="371.23" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">40</text>
+  <text x="251.35" y="381.84" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">50.1°</text>
+  <polygon points="666.44,734.70 642.86,693.86 595.70,693.86 572.13,734.70 595.70,775.53 642.86,775.53" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="619.28" y="733.00" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">41</text>
+  <text x="619.28" y="743.61" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.0°</text>
+  <polygon points="146.03,199.79 114.10,165.10 68.08,175.40 54.00,220.41 85.93,255.10 131.95,244.80" fill="#cabd6f" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="100.02" y="208.40" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">42</text>
+  <text x="100.02" y="219.01" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">12.6°</text>
+  <polygon points="512.48,580.70 488.88,539.88 441.72,539.91 418.17,580.76 441.78,621.58 488.93,621.55" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="465.33" y="579.03" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">43</text>
+  <text x="465.33" y="589.64" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.0°</text>
+  <polygon points="808.25,859.25 774.90,825.90 729.35,838.11 717.15,883.66 750.49,917.00 796.04,904.80" fill="#e8c36a" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="762.70" y="869.75" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">44</text>
+  <text x="762.70" y="880.36" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">15.0°</text>
+  <polygon points="363.02,431.21 339.39,390.39 292.24,390.44 268.70,431.31 292.33,472.12 339.48,472.07" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="315.86" y="429.56" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">45</text>
+  <text x="315.86" y="440.17" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.1°</text>
+  <polygon points="726.23,794.49 702.65,753.65 655.49,753.65 631.92,794.49 655.49,835.32 702.65,835.32" fill="#2a9d8e" fill-opacity="0.90" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="679.07" y="792.79" text-anchor="middle" font-family="monospace" font-size="11.3" font-weight="bold" fill="#0f172a">46</text>
+  <text x="679.07" y="803.40" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#0f172a">0.0°</text>
+  <text x="460.0" y="42" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#f8fafc">hexintan n=46: s = 17.21965463  [prev 17.21966+, &#916;=-0.000005]</text>
+</svg>
